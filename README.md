@@ -24,10 +24,10 @@ Build for production (runs strict `tsc` type-checking before Vite bundling):
 npm run build
 ```
 
-## JetBrains Tooling Evidence
-This project is developed and maintained using **JetBrains WebStorm** and **Junie**:
-- Strict TypeScript inspections (`strict`, `noUnusedLocals`, `noUnusedParameters`) verified via WebStorm IDE inspections.
-- Project configuration and AI-assisted development traces are committed under `.idea/` and `.junie/` (excluding user-local workspace files) per hackathon submission requirements.
+## JetBrains Tooling
+- JetBrains All Products Pack and AI Ultimate licenses redeemed for this hackathon on 2026-12-16.
+- Strict TypeScript configuration (`strict`, `noUnusedLocals`, `noUnusedParameters`) is committed in `tsconfig.json`.
+- `.idea/` / `.junie/` project files will be added after the project is opened in a JetBrains IDE; they are not in the repository yet.
 
 ## License
 MIT
